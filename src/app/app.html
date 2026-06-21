@@ -1,0 +1,19 @@
+<div class="w-full h-screen bg-slate-950 text-slate-100 font-sans flex flex-col overflow-hidden">
+  <header class="h-16 flex items-center justify-between px-4 border-b border-slate-800">
+    <h1 class="text-xl font-bold">NJ AI</h1>
+    <div class="w-10 h-10 rounded-full bg-slate-800 border-2 border-slate-700 shadow-sm overflow-hidden">
+      <img src="https://ui-avatars.com/api/?name=NJ&background=334155&color=F8FAFC" alt="Avatar">
+    </div>
+  </header>
+
+  <main class="flex-1 overflow-y-auto">
+    <router-outlet />
+  </main>
+
+  <footer class="h-16 border-t border-slate-800 flex items-center justify-around text-slate-500">
+    <mat-icon class="hover:text-amber-500 cursor-pointer">home</mat-icon>
+    <mat-icon class="hover:text-amber-500 cursor-pointer">school</mat-icon>
+    <mat-icon class="hover:text-amber-500 cursor-pointer">chat</mat-icon>
+    <mat-icon class="hover:text-amber-500 cursor-pointer">person</mat-icon>
+  </footer>
+</div>
